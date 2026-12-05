@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mini Mayhem</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="joinScreen" class="overlay">
+  <div class="panel">
+    <div class="logo">MINI <span>MAYHEM</span></div>
+    <p class="sub">A chaotic multiplayer party game</p>
+    <input id="nameInput" maxlength="16" placeholder="Enter your player name" value="Player">
+    <button id="joinBtn">JOIN THE GAME</button>
+    <small>Share this website address with friends to play together.</small>
+  </div>
+</div>
+<div id="hud">
+  <div class="topline"><div class="brand">MINI <b>MAYHEM</b></div><div id="roundLabel">LOBBY</div><div id="playersLabel">0 PLAYERS</div></div>
+  <div id="gameInfo"><strong id="gameName">WAITING FOR PLAYERS</strong><span id="gameDesc">Join the lobby and get ready!</span></div>
+  <div id="timer">--</div>
+  <div id="target"></div>
+  <div id="status"></div>
+  <div class="bottomHelp">WASD / ARROWS: MOVE <i>•</i> MOUSE: CAMERA <i>•</i> SPACE: JUMP <i>•</i> SHIFT: SPRINT <i>•</i> CLICK GAME TO LOCK MOUSE</div>
+  <button id="startBtn">START ROUND</button>
+</div>
+<div id="crosshair">+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="game.js"></script>
+</body></html>
